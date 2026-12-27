@@ -179,21 +179,24 @@ Python, Django, HTML, CSS, Bootstrap, SQLite
 
 ---
 
-## 🔬 Research & Academic Interests
 
-### MSc Research
+<h2 align="center">🏆 Achievements</h2>
 
-*Examining the Impact of Privacy Protection and Perceived Risk on Consumer Trust in AR-Based Online Shopping.*
+<p align="center">
+  <img
+    src="https://gitshine.com/trophy?username=Riaz-se&amp;theme=algolia&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;margin-h=8&amp;row=2&amp;column=5&amp;title=Stars,Followers,Commits,Repositories,PullRequest,Issues,Experience,Reviews"
+    alt="GitHub Achievements"
+    width="100%"
+  />
+</p>
 
-**Research Interests:**
-- Artificial Intelligence and Machine Learning
-- Predictive Analytics
-- Consumer Behavior in Social Commerce
-- Augmented Reality in Online Shopping
-- Privacy Protection and Consumer Trust
-- Explainable Artificial Intelligence (XAI)
+<p align="center">
+  <img
+    src="https://github-profile-trophy.screw-hand.vercel.app/?username=Riaz-se&amp;theme=algolia&amp;rank=SECRET&amp;wantMultipleLang=true&amp;column=1"
+    alt="Multilanguage Achievement"
+  />
+</p>
 
-I am particularly interested in applying machine learning techniques to real-world problems and developing research-driven solutions.
 
 ---
 
