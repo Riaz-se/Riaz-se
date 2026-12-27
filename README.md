@@ -169,16 +169,18 @@ I am particularly interested in applying machine learning techniques to real-wor
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Riaz-se&show_icons=true&theme=transparent&title_color=0F766E&icon_color=0F766E&text_color=334155&border_color=CBD5E1" alt="GitHub Statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riaz-se&layout=compact&theme=transparent&title_color=0F766E&text_color=334155&border_color=CBD5E1" alt="Top Languages"/>
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Statistics"/>
+  <img width="49%" src="./profile/top-langs.svg" alt="Top Languages"/>
 </p>
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=Riaz-se&theme=default&ring=0F766E&fire=0F766E&currStreakLabel=0F766E&border=CBD5E1" alt="GitHub Contribution Streak"/>
 </p>
+
 
 ---
 
