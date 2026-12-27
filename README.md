@@ -178,26 +178,11 @@ Python, Django, HTML, CSS, Bootstrap, SQLite
 </p>
 
 ---
+<h2>🏆 Achievements</h2>
 
-
-<h2 align="center">🏆 Achievements</h2>
-
-<p align="center">
-  <img
-    src="https://gitshine.com/trophy?username=Riaz-se&amp;theme=algolia&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;margin-h=8&amp;row=2&amp;column=5&amp;title=Stars,Followers,Commits,Repositories,PullRequest,Issues,Experience,Reviews"
-    alt="GitHub Achievements"
-    width="100%"
-  />
+<p align="left">
+  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=Riaz-se&theme=darkhub&no-frame=true&column=8&wantMultipleLang=true" />
 </p>
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy.screw-hand.vercel.app/?username=Riaz-se&amp;theme=algolia&amp;rank=SECRET&amp;wantMultipleLang=true&amp;column=1"
-    alt="Multilanguage Achievement"
-  />
-</p>
-
-
 ---
 
 
